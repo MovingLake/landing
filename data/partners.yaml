@@ -13,3 +13,6 @@
 - name: "Guesty"
   url: "https://www.guesty.com/integrations-marketplace/"
   image: "/img/guesty-v2.jpeg"
+- name: "kWhound"
+  url: "https://www.kwhound.com/"
+  image: "/img/kwhound.png"
